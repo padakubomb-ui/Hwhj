@@ -1,0 +1,6 @@
+{
+  "name": "Ascend",
+  "description": "A gamified self-improvement platform transforming real-life activities into a futuristic cyberpunk RPG progression system with an AI Coach and boss battles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
